@@ -1,0 +1,192 @@
+
+
+[
+    {
+        "name": "Harvard University",
+        "country": "USA",
+        "course": "Computer Science",
+        "fees": "$50,000",
+        "link": "https://www.harvard.edu",
+        "image": "images/borno.png"
+    },
+
+    {
+        "name": "University of Toronto",
+        "country": "Canada",
+        "course": "Engineering",
+        "fees": "$40,000",
+        "link": "https://www.utoronto.ca",
+        "image": "images/siam.png"
+    },
+
+    {
+        "name": "Oxford University",
+        "country": "UK",
+        "course": "Medicine",
+        "fees": "$45,000",
+        "link": "https://www.ox.ac.uk",
+        "image": "images/sayon.png"
+    },
+
+
+    {
+        "name": "Stanford University",
+        "country": "USA",
+        "course": "Engineering",
+        "fees": "$55,000",
+        "link": "https://www.stanford.edu"
+    },
+
+    {
+        "name": "Massachusetts Institute of Technology",
+        "country": "USA",
+        "course": "Technology",
+        "fees": "$57,000",
+        "link": "https://www.mit.edu"
+    },
+
+    {
+        "name": "University of Cambridge",
+        "country": "UK",
+        "course": "Law",
+        "fees": "$48,000",
+        "link": "https://www.cam.ac.uk"
+    },
+
+    {
+        "name": "Yale University",
+        "country": "USA",
+        "course": "Business",
+        "fees": "$53,000",
+        "link": "https://www.yale.edu"
+    },
+
+    {
+        "name": "Princeton University",
+        "country": "USA",
+        "course": "Physics",
+        "fees": "$52,000",
+        "link": "https://www.princeton.edu"
+    },
+
+    {
+        "name": "Columbia University",
+        "country": "USA",
+        "course": "Journalism",
+        "fees": "$54,000",
+        "link": "https://www.columbia.edu"
+    },
+
+    {
+        "name": "University of Chicago",
+        "country": "USA",
+        "course": "Economics",
+        "fees": "$51,000",
+        "link": "https://www.uchicago.edu"
+    },
+
+    {
+        "name": "University of Melbourne",
+        "country": "Australia",
+        "course": "Medicine",
+        "fees": "$43,000",
+        "link": "https://www.unimelb.edu.au"
+    },
+
+    {
+        "name": "Australian National University",
+        "country": "Australia",
+        "course": "Political Science",
+        "fees": "$41,000",
+        "link": "https://www.anu.edu.au"
+    },
+
+    {
+        "name": "University of Sydney",
+        "country": "Australia",
+        "course": "Engineering",
+        "fees": "$42,000",
+        "link": "https://www.sydney.edu.au"
+    },
+
+    {
+        "name": "National University of Singapore",
+        "country": "Singapore",
+        "course": "Computer Science",
+        "fees": "$39,000",
+        "link": "https://www.nus.edu.sg"
+    },
+
+    {
+        "name": "Nanyang Technological University",
+        "country": "Singapore",
+        "course": "AI & Robotics",
+        "fees": "$38,000",
+        "link": "https://www.ntu.edu.sg"
+    },
+
+    {
+        "name": "University of Tokyo",
+        "country": "Japan",
+        "course": "Robotics",
+        "fees": "$35,000",
+        "link": "https://www.u-tokyo.ac.jp"
+    },
+
+    {
+        "name": "Kyoto University",
+        "country": "Japan",
+        "course": "Biotechnology",
+        "fees": "$34,000",
+        "link": "https://www.kyoto-u.ac.jp"
+    },
+
+    {
+        "name": "Tsinghua University",
+        "country": "China",
+        "course": "Engineering",
+        "fees": "$30,000",
+        "link": "https://www.tsinghua.edu.cn"
+    },
+
+    {
+        "name": "Peking University",
+        "country": "China",
+        "course": "Medicine",
+        "fees": "$31,000",
+        "link": "https://www.pku.edu.cn"
+    },
+
+    {
+        "name": "Seoul National University",
+        "country": "South Korea",
+        "course": "Computer Engineering",
+        "fees": "$29,000",
+        "link": "https://www.snu.ac.kr"
+    },
+
+    {
+        "name": "KAIST",
+        "country": "South Korea",
+        "course": "Artificial Intelligence",
+        "fees": "$28,000",
+        "link": "https://www.kaist.ac.kr"
+    },
+
+    {
+        "name": "ETH Zurich",
+        "country": "Switzerland",
+        "course": "Data Science",
+        "fees": "$22,000",
+        "link": "https://ethz.ch"
+    },
+
+    {
+        "name": "EPFL",
+        "country": "Switzerland",
+        "course": "Electrical Engineering",
+        "fees": "$21,000",
+        "link": "https://www.epfl.ch"
+    }
+
+]
